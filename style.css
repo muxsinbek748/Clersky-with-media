@@ -16,7 +16,7 @@ nav div{
     gap: 30px;
 }
 nav button{
-    width: 141px;
+    width: 100px;
     height: 52px;
     border-radius: 160px;
     background-color: #198C36;
@@ -55,4 +55,5 @@ header h1{
     header img{
         width: 400px;
     }
+
 }
