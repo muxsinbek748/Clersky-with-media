@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: #163A24;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    padding: 10px 230px;
+}
+nav div{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+nav button{
+    width: 141px;
+    height: 52px;
+    border-radius: 160px;
+    background-color: #198C36;
+    color: white;
+}
+
+header{
+    background-color: #163A24;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    color: white;
+    padding: 0 230px;
+}
+
+header h1{
+    margin-bottom: 18px;
+    font-size: 48px;
+}
+
+
+@media (min-width: 0) and (max-width:767px) {
+    nav{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        padding: 10px 30px;
+    }
+    nav img{
+        width: 100px;
+    }
+    header{
+        flex-direction: column;
+        padding: 0;
+    }
+    header img{
+        width: 400px;
+    }
+}
